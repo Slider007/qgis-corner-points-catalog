@@ -1,7 +1,7 @@
 # Плагин QGIS «Угловые точки и ведомость координат»
 
 Устройство и возможности — в `README.md`. Общие правила модулей компании — в
-`~/Projects/QGIS/CLAUDE.md`.
+`~/Projects/01_altan/qgis/CLAUDE.md`.
 
 ## Как выпускать версию
 
@@ -48,7 +48,7 @@ QGIS 3.40.5, 3.44 и 4.2.3 — 25/25, `static_check` чист):
   пуш пользователь не подтверждал.
 - `core.py` подставляет `msk.USER_AGENT`, `table_algorithm.py` зовёт
   `crs_for(item, register=False)` — подробности в «Устройстве» выше.
-- `collision_check.py --root ~/Projects/QGIS` → 0 ошибок, 0 предупреждений;
+- `collision_check.py --root ~/Projects/01_altan/qgis` → 0 ошибок, 0 предупреждений;
   все три копии `msk.py` (здесь, в оригинале, в `dxf_attr_export`) байт в байт.
 
 ## Правило проверки 2026-10-01
